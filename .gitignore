@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Reports and slides are kept out of this repository
+report/
+*.tex
+*.aux
+*.log
+*.toc
+*.nav
+*.snm
+
+# Large regenerable outputs
+comprehensive_results.html
+topic_modeling_results.csv
+*.zip
+
+# Caches
+.cache/
+nltk_data/
+
+# Credentials
+.env
