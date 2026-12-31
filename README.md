@@ -105,3 +105,7 @@ Python · scikit-learn · gensim · NLTK · BERTopic · pyLDAvis · pandas · Nu
 - Comparing a probabilistic model against a matrix factorisation on equal footing, and reporting where they disagree
 - Distributional evaluation of clustering quality (entropy, Gini, inter-model agreement) beyond eyeballing top words
 - Communicating unsupervised results through targeted visualisation
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE).
